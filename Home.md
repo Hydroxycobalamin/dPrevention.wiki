@@ -1,5 +1,3 @@
 Welcome to the dPrevention wiki!
 
-# TODO: Add admin documentation
-
-# TODO: Add scripter documentation
+This wiki is still a progress. Feel free to contribute to!
