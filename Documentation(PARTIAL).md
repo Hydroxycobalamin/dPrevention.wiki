@@ -20,3 +20,15 @@
 |dPrevention.command.main|Allows players to access the /dPrevention command, to access claim info and get the claim tool.|Player|
 |dPrevention.bypass.\<flag\>|Allows admins or moderators to bypass flags. Replace \<flag\> with a * to bypass all or use the flag name.|Admin|
 |dPrevention.admin|Allows admins to alter world flags and create admin claims.|Admin|
+
+## Create and expand claims.
+
+Use the `/dprevention tool` command to get your tool. Right Click with the tool in your hand to either change the mode to `claim` or `expand`, depending if you're outside or inside a claim.
+
+### Claim Mode
+
+Left click a block with your tool to start your selection and mark your first corner. Afterwards right click a block to mark the last corner and create your claim. Areas will expand from 0 to 255 if the configuration is not changed.
+
+### Expand Mode
+
+Left click a corner of your claim, highlighted as `glowstone` to mark the first location. Right click a block to mark the last corner and either expand or shrink your claim.
