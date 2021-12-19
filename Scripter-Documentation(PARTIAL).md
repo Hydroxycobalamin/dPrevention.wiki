@@ -18,11 +18,11 @@ The following player flags are provided by dPrevention
 |dPrevention.selection|\<CuboidTag\>|Holds the cuboid the player has selected while claiming/expanding|
 |dPrevention.location|\<LocationTag\>|Holds the initial location, while expanding.|
 |dPrevention.show_fake_locations|\<ListTag(LocationTag)\>|Returns the current locations of showfake, while expanding.|
-|dPrevention.blocks.amount.in_use|\<int\>|Returns the amount of blocks, which are in use.|
-|dPrevention.blocks.amount.per_time|\<int\>|Returns the amount of blocks, the player has received from playing.|
-|dPrevention.blocks.amount.per_block|\<int\>|Returns the amount of blocks, the player has received from items.|
+|dPrevention.blocks.amount.in_use|\<ElementTag(Number)\>|Returns the amount of blocks, which are in use.|
+|dPrevention.blocks.amount.per_time|\<ElementTag(Number)\>|Returns the amount of blocks, the player has received from playing.|
+|dPrevention.blocks.amount.per_block|\<ElementTag(Number)\>|Returns the amount of blocks, the player has received from items.|
 |dPrevention.blocks.reached_max|\<bool\>|Returns a boolean, which states whether the player has reached the blocks-per-time limit.|
-|dPrevention.areas.count|\<int\>|Returns the number of areas the player owns.|
+|dPrevention.areas.count|\<ElementTag(Number)\>|Returns the number of areas the player owns.|
 |dPrevention.areas.cuboids|\<ListTag(Element)\>|Returns the cuboid note names that the player owns, in a list.|
 
 ## World Flags
