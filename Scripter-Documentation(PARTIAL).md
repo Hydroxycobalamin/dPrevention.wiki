@@ -23,16 +23,16 @@ The following player flags are provided by dPrevention
 |dPrevention.blocks.amount.per_block|\<ElementTag(Number)\>|Returns the amount of blocks, the player has received from items.|
 |dPrevention.blocks.reached_max|\<bool\>|Returns a boolean, which states whether the player has reached the blocks-per-time limit.|
 |dPrevention.areas.count|\<ElementTag(Number)\>|Returns the number of areas the player owns.|
-|dPrevention.areas.cuboids|\<ListTag(Element)\>|Returns the cuboid note names that the player owns, in a list.|
+|dPrevention.areas.cuboids|\<ListTag(ElementTag)\>|Returns the cuboid note names that the player owns, in a list.|
 
 ## World Flags
 The following world flags are provided by dPrevention
 
 |Flag|Object|
 |---|---|
-|dPrevention.areas.cuboids|\<ListTag(Element)\>|
-|dPrevention.areas.ellipsoids|\<ListTag(Element)\>|
-|dPrevention.areas.polygons|\<ListTag(Element)\>|
+|dPrevention.areas.cuboids|\<ListTag(ElementTag)\>|
+|dPrevention.areas.ellipsoids|\<ListTag(ElementTag)\>|
+|dPrevention.areas.polygons|\<ListTag(ElementTag)\>|
 
 #TODO
 add more flags, also explain them
