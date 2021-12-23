@@ -18,6 +18,7 @@
 |denizen.clickable|Any user should have this permission. It allows players to click on clickables from denizen. https://meta.denizenscript.com/Docs/Commands/clickable|Player
 |dPrevention.command.flags|Allows players to access the /flags command to change flags of his claim.|Player|
 |dPrevention.command.main|Allows players to access the /dPrevention command, to access claim info and get the claim tool.|Player|
+|dPrevention.flag.\<flag\>|Allows players to change a specific flag on their own claims. Use * as catch all.|Player|
 |dPrevention.bypass.\<flag\>|Allows admins or moderators to bypass flags. Replace \<flag\> with a * to bypass all or use the flag name.|Admin|
 |dPrevention.admin|Allows admins to alter world flags and create admin claims.|Admin|
 
