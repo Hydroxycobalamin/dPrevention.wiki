@@ -24,6 +24,7 @@ The following player flags are provided by dPrevention
 |dPrevention.blocks.reached_max|\<bool\>|Returns a boolean, which states whether the player has reached the blocks-per-time limit.|
 |dPrevention.areas.count|\<ElementTag(Number)\>|Returns the number of areas the player owns.|
 |dPrevention.areas.cuboids|\<ListTag(ElementTag)\>|Returns the cuboid note names that the player owns, in a list.|
+|dPrevention.remove_cuboid|\<CuboidTag\>|Returns the current CuboidTag which is marked for deletion.|
 
 ## World Flags
 The following world flags are provided by dPrevention
