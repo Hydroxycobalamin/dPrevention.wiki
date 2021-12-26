@@ -4,13 +4,14 @@
 
 * Players can claim their areas themselves. They need 'blocks' an dPrevention related currency.
 * Players can also expand or shrink their areas via dPrevention tool. To obtain it they must use the /dPrevention tool command.
-* Players can add and remove flags to their claims and also let specific user bypass them.
+* Players can add and remove flags to their claims(they must have the proper permission to do that) and also let specific user bypass them.
 * Players can see info about their blocks and current claims via /dPrevention info
 
 * Admins can create admin claims via. /dPrevention cuboid/ellipsoid/polygon
-* Admins bypassing flags when they have a permission in the format: dPrevention.bypass:<flag>
-* A claim reaches from 0 to 255 by default. The default depth can be changed in the config, useful for 1.18 servers.
-* Players can obtain a maximum of 2000 blocks per time and 25 blocks every 5 minutes. It's also configurable in the config.
+* Created admin claims can be managed via /dprevention admininfo.
+* Admins bypassing flags when they have a permission in the format: dPrevention.bypass.<flag>
+* A claim reaches from 0 to the maximum height limit by default. The default depth can be changed in the config, useful for 1.18 servers.
+* Players can obtain a maximum of 2000 blocks per time and 25 blocks every 5 minutes. It's configurable in the config.
 
 ## Permissions
 |Permission|Description|Type
@@ -33,3 +34,25 @@ Left click a block with your tool to start your selection and mark your first co
 ### Expand Mode
 
 Left click a corner of your claim, highlighted as `glowstone` to mark the first location. Right click a block to mark the last corner and either expand or shrink your claim.
+
+## Configure Flags
+
+There are two ways to configure flags. Either you run the /flags command in the area or you use /dprevention info to configure flags from far away.
+
+### Flags command
+
+The flags command directly brings you into the flag menu. 
+
+## Controls
+
+# Leftclick
+
+A simple left click will toggle the flag to true or false. If it's a flag that requires additional input such as the `entities` flag it will ask you to provide this input via chat. To remove additional input, you can simply type it again so for example if the input was ZOMBIE and you want to allow ZOMBIEs to spawn on your claim, simply type ZOMBIE again.
+
+# Shift + Leftclick
+
+Via Shift + Leftclick you can whitelist specific players to bypass your flags. The flag MUST be `false` to make it work. To remove a whitelisted player simply type his name again.
+
+# Shift + Rightclick
+
+Shift + Rightclick will output all players you whitelisted for the flag you clicked on.
