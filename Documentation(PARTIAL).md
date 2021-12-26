@@ -23,6 +23,33 @@
 |dPrevention.bypass.\<flag\>|Allows admins or moderators to bypass flags. Replace \<flag\> with a * to bypass all or use the flag name.|Admin|
 |dPrevention.admin|Allows admins to alter world flags and create admin claims.|Admin|
 
+## Flags
+|Flag|Description|Type
+|---|---|---|
+|block-break|Prevents players from breaking blocks.|Player|
+|block-place|Prevents players from placing blocks and hanging entities.|Player|
+|use|Prevents players from using doors, levers, buttons, pressure_plates, and anvils|Player|
+|lighter|Prevents players from using flint_and_steel and fire_charges|Player|
+|pvp|Prevents PvP|Player|
+|container-access|Prevents players from accessing containers.|Player|
+|teleport-item|Prevents players from teleporting into the claim.|Player|
+|item-frame-rotation|Prevents players from rotating item_frames.|Player|
+|fire-damage|Prevents blocks from burning.|Block|
+|block-fades|Prevents blocks from fading.|Block|
+|block-grows|Prevents blocks from growing.|Block|
+|block-ignites|Prevents blocks from igniting.|Block|
+|tnt|Prevents blocks from exploding. Prevents also explosions from entities.|Block/Entity|
+|vehicle-break|Prevents the breaking of vehicles|Vehicle|
+|vehicle-place|Prevents the placing of vehicles|Vehicle|
+|block-change|Prevents entities from changing blocks|Entity|
+|entity-damage|Prevents damage by entities|Entity|
+|piston|Prevents pistons from modifying claims|Block|
+|lava-spread|Prevents lava from spreading.|Block|
+|water-spread|Prevents water from spreading.|Block|
+|spawn-monster|Prevents monsters from spawning.|Entity|
+|spawn-living|Prevents living-entities from spawning.|Entity|
+|entities|Prevents specific entities from spawning.|Entity|
+
 ## Create and expand claims.
 
 Use the `/dprevention tool` command to get your tool. Right Click with the tool in your hand to either change the mode to `claim` or `expand`, depending if you're outside or inside a claim.
