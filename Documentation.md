@@ -2,8 +2,8 @@
 
 ## Features
 
-* Players can claim their areas themselves. They need 'blocks' an dPrevention related currency.
-* Players can also expand or shrink their areas via dPrevention tool. To obtain it they must use the /dPrevention tool command.
+* Players can claim their areas themselves. They need 'blocks' an dPrevention related currency. 'blocks' are also obtainable via play time.
+* Players can expand or shrink their areas via dPrevention tool. To obtain it they must use the /dPrevention tool command.
 * Players can add and remove flags to their claims(they must have the proper permission to do that) and also let specific user bypass them.
 * Players can see info about their blocks and current claims via /dPrevention info
 
@@ -12,6 +12,7 @@
 * Admins bypassing flags when they have a permission in the format: dPrevention.bypass.<flag>
 * A claim reaches from 0 to the maximum height limit by default. The default depth can be changed in the config, useful for 1.18 servers.
 * Players can obtain a maximum of 2000 blocks per time and 25 blocks every 5 minutes. It's configurable in the config.
+* Areas do have a priority. Useful for admin claims. It's not available for players yet.
 
 ## Permissions
 |Permission|Description|Type
