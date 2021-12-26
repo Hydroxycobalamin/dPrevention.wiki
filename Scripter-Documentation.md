@@ -1,8 +1,4 @@
-# TODO
-
-Add documenation about used flags, what which flag returns and how to make use of dPrevention.
-
-# Items
+# Currency
 The 'blocks' currency can be obtained from any item which is flagged with `dPrevention.blocks:<ElementTag(Number)`. It will be taken when the player right clicks with this item in his hand.
 
 # Flags
@@ -46,5 +42,10 @@ The following world flags are provided by dPrevention
 |---|---|---|
 |allow|\<bool\>|When an event is allowed to happen, the relevant queue will be flagged to stop the cancellation.|
 
-#TODO
-add more flags, also explain them
+# Procedures
+|Name|Input|Output|Description|
+|---|---|---|---|
+|dPrevention_get_costs|\<CuboidTag\>|\<ElementTag(Number)\>|Returns the costs of a cuboid|
+|dPrevention_get_blocks|None|\<ElementTag(Number)\>|Returns the linked player's free blocks|
+|dPrevention_get_areas|\<LocationTag\>|\<ListTag(AreaObject)\>|Returns a list of area objects on the location|
+|dPrevention_info_data|\<MapTag\>|\<MapTag\>|Formats the claimed items in the dPrevention_menu. Shouldn't be touched|
