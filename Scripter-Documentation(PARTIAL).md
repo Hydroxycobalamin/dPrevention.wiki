@@ -24,16 +24,27 @@ The following player flags are provided by dPrevention
 |dPrevention.blocks.reached_max|\<bool\>|Returns a boolean, which states whether the player has reached the blocks-per-time limit.|
 |dPrevention.areas.count|\<ElementTag(Number)\>|Returns the number of areas the player owns.|
 |dPrevention.areas.cuboids|\<ListTag(ElementTag)\>|Returns the cuboid note names that the player owns, in a list.|
-|dPrevention.remove_cuboid|\<CuboidTag\>|Returns the current CuboidTag which is marked for deletion.|
+|dPrevention.remove_area|\<AreaObject\>|Returns the current AreaObject which is marked for deletion.|
+|dPrevention.type_integer|\<AreaObject\>|Returns the AreaObject which is marked for changing the priority.|
+|dPrevention.inventory_menu|\<MapTag\>|Returns a map of pages(keys) and list of items(values), to fill the dPrevention_Menu.|
+|dPrevention.allow.\<flag\>|\<bool\>|To reduce multifiring of events, the player receives a flag for a tick if he's allowed, to prevent it.|
 
 ## World Flags
 The following world flags are provided by dPrevention
 
-|Flag|Object|
-|---|---|
-|dPrevention.areas.cuboids|\<ListTag(ElementTag)\>|
-|dPrevention.areas.ellipsoids|\<ListTag(ElementTag)\>|
-|dPrevention.areas.polygons|\<ListTag(ElementTag)\>|
+|Flag|Object|Description
+|---|---|---|
+|dPrevention.areas.cuboids|\<ListTag(ElementTag)\>|Returns all non-admin cuboid note names of the world.|
+|dPrevention.areas.ellipsoids|\<ListTag(ElementTag)\>|Returns all non-admin ellipsoid note names of the world.|
+|dPrevention.areas.polygons|\<ListTag(ElementTag)\>|Returns all non-admin polygon note names of the world.|
+|dPrevention.areas.admin.cuboids|\<ListTag(ElementTag)\>|Returns all admin cuboid note names of the world.|
+|dPrevention.areas.admin.ellipsoids|\<ListTag(ElementTag)\>|Returns all admin ellipsoid note names of the world.|
+|dPrevention.areas.admin.polygons|\<ListTag(ElementTag)\>|Returns all admin polygon note names of the world.|
+
+## Queue Flags
+|Flag|Object|Description|
+|---|---|---|
+|allow|\<bool\>|When an event is allowed to happen, the relevant queue will be flagged to stop the cancellation.|
 
 #TODO
 add more flags, also explain them
