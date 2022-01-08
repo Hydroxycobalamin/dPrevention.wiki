@@ -59,7 +59,7 @@ Use the `/dprevention tool` command to get your tool. Right Click with the tool 
 
 ## Claim Mode
 
-Left click a block with your tool to start your selection and mark your first corner. Afterwards right click a block to mark the last corner and create your claim. Areas will expand from 0 to 255 by default.
+Left click a block with your tool to start your selection and mark your first corner. Afterwards right click a block to mark the last corner and create your claim. Areas will expand from 0 to the maximum height of the world by default.
 
 ## Expand Mode
 
