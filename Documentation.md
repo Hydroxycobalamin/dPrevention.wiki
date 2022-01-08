@@ -1,6 +1,6 @@
 #TODO: Explain how to install dPrevention, explain commands and how dPrevention works.
 
-## Features
+# Features
 
 * Players can claim their areas themselves. They need 'blocks' a dPrevention related currency. 'blocks' are also obtainable via play time.
 * Players can expand and shrink their areas via dPrevention tool. To obtain it they must use the /dPrevention tool command.
@@ -15,7 +15,7 @@
 * A claim reaches from 0 to the maximum height limit by default. The default depth can be changed in the config, useful for 1.18 servers.
 * Areas do have a priority. Useful for admin claims. It's not available for players yet.
 
-## Permissions
+# Permissions
 |Permission|Description|Type
 |---|---|---|
 |denizen.clickable|Any user should have this permission. It allows players to click on clickables from denizen. https://meta.denizenscript.com/Docs/Commands/clickable|Player
@@ -26,7 +26,7 @@
 |dPrevention.bypass.\<flag\>|Allows admins or moderators to bypass flags. Replace \<flag\> with a * to bypass all or use the flag name.|Admin|
 |dPrevention.admin|Allows admins to alter world flags and create admin claims.|Admin|
 
-## Flags
+# Flags
 |Flag|Description|Type
 |---|---|---|
 |block-break|Prevents players from breaking blocks.|Player|
@@ -53,15 +53,15 @@
 |spawn-living|Prevents living-entities from spawning.|Entity|
 |entities|Prevents specific entities from spawning.|Entity|
 
-## Create and expand claims.
+# Create and expand claims.
 
 Use the `/dprevention tool` command to get your tool. Right Click with the tool in your hand to either change the mode to `claim` or `expand`, depending if you're outside or inside a claim.
 
-### Claim Mode
+## Claim Mode
 
 Left click a block with your tool to start your selection and mark your first corner. Afterwards right click a block to mark the last corner and create your claim. Areas will expand from 0 to 255 by default.
 
-### Expand Mode
+## Expand Mode
 
 Left click a corner of your claim, highlighted as `glowstone` to mark the first location. Right click a block to mark the last corner and either expand or shrink your claim.
 
@@ -69,9 +69,9 @@ Left click a corner of your claim, highlighted as `glowstone` to mark the first 
 
 There are two ways to configure flags. Either you run the /flags command in the area or you use /dprevention info to configure flags from far away.
 
-## Flag-Menu Controls
+# Flag-Menu Controls
 
-### Leftclick
+## Leftclick
 
 A simple left click will toggle the flag to true or false. If it's a flag that requires additional input such as the `entities` flag it will ask you to provide this input via chat. To remove additional input, you can simply type it again so for example if the input was ZOMBIE and you want to allow ZOMBIEs to spawn on your claim, simply type ZOMBIE again.
 
