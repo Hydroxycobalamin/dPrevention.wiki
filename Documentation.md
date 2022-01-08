@@ -69,20 +69,20 @@ Left click a corner of your claim, highlighted as `glowstone` to mark the first 
 
 There are two ways to configure flags. Either you run the /flags command in the area or you use /dprevention info to configure flags from far away.
 
-# Flag-Menu Controls
+## Flag-Menu Controls
 
-## Leftclick
+### Leftclick
 
 A simple left click will toggle the flag to true or false. If it's a flag that requires additional input such as the `entities` flag it will ask you to provide this input via chat. To remove additional input, you can simply type it again so for example if the input was ZOMBIE and you want to allow ZOMBIEs to spawn on your claim, simply type ZOMBIE again.
 
-## Shift + Leftclick
+### Shift + Leftclick
 
 Via Shift + Leftclick you can whitelist specific players to bypass your flags. The flag MUST be `false` to make it work. To remove a whitelisted player simply type his name again.
 
-## Shift + Rightclick
+### Shift + Rightclick
 
 Shift + Rightclick will output all players you whitelisted for the flag you clicked on.
 
-## dPrevention command
+### dPrevention command
 
 If you use /dprevention info, a menu will appear. In this menu you can left click a claim to access the flag menu. Via right click you can delete your claims, you will be prompted to type `delete`. The Grass_Block below will show your 'blocks'. If you have more than 45 Claims, you can change the page by clicking on the `stone` in the bottom right corner via left and right click.
