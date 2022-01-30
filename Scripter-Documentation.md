@@ -55,9 +55,10 @@ The following world flags are provided by dPrevention
 
 Triggers: when a dPrevention area was created
 
-Has Player: Always
+Has Player: Always. - this adds switches 'flagged:<flag name>' + 'permission:<node>', in addition to the '<player>' link.
 
 Contexts: 
-
-<context.is_userclaim> returns true if the claim is a userclaim.
-<context.area> returns the AreaTag of the dPrevention area.
+|Context|Description|
+|-------|-----------|
+|<context.is_userclaim> |returns true if the claim is a userclaim.|
+|<context.area>| returns the AreaTag of the dPrevention area.|
