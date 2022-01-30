@@ -55,7 +55,7 @@ The following world flags are provided by dPrevention
 
 Triggers: when a dPrevention area was created
 
-Has Player: Always. - this adds switches 'flagged:<flag name>' + 'permission:<node>', in addition to the '<player>' link.
+Has Player: Always. - this adds switches 'flagged:\<flag name\>' + 'permission:\<node\>', in addition to the '\<player\>' link.
 
 Contexts: 
 |Context|Description|
