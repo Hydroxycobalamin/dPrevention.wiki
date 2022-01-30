@@ -49,3 +49,15 @@ The following world flags are provided by dPrevention
 |dPrevention_get_blocks|None|\<ElementTag(Number)\>|Returns the linked player's free blocks|
 |dPrevention_get_areas|\<LocationTag\>|\<ListTag(AreaObject)\>|Returns a list of area objects on the location|
 |dPrevention_info_data|\<MapTag\>|\<MapTag\>|Formats the claimed items in the dPrevention_menu. Shouldn't be touched|
+
+# Custom Events
+## custom event id:dPrevention_area_created
+
+Triggers: when a dPrevention area was created
+
+Has Player: Always
+
+Contexts: 
+
+<context.is_userclaim> returns true if the claim is a userclaim.
+<context.area> returns the AreaTag of the dPrevention area.
