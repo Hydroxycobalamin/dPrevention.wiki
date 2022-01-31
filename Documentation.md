@@ -14,6 +14,7 @@
 * Admins bypassing flags when they have a permission in the format: `dPrevention.bypass.<flag>`
 * A claim reaches from 0 to the maximum height limit by default. The default depth can be changed in the config, useful for 1.18 servers.
 * Areas do have a priority. Useful for admin claims. It's not available for players yet.
+* Vehicles are protected aslong the vehicle-hijacking config option is set to false.
 
 # Permissions
 |Permission|Description|Type
@@ -37,6 +38,7 @@
 |container-access|Prevents players from accessing containers.|Player|
 |teleport-item|Prevents players from teleporting into the claim.|Player|
 |item-frame-rotation|Prevents players from rotating item_frames.|Player|
+|vehicle-ride|Prevents players from accessing vehicles. Get bypassed by the users ride-whitelist.|Player|
 |fire-damage|Prevents blocks from burning.|Block|
 |block-fades|Prevents blocks from fading.|Block|
 |block-grows|Prevents blocks from growing.|Block|
@@ -86,3 +88,21 @@ Shift + Rightclick will output all players you whitelisted for the flag you clic
 ### dPrevention command
 
 If you use /dprevention info, a menu will appear. In this menu you can left click a claim to access the flag menu. Via right click you can delete your claims, you will be prompted to type `delete`. The Grass_Block below will show your 'blocks'. If you have more than 45 Claims, you can change the page by clicking on the `stone` in the bottom right corner via left and right click.
+
+# FAQ
+
+## Create a claim as player
+To create a claim you must right-click outside a claim with the `dPrevention tool` in your hand. You will automatically be set to the claim-mode. Now you have to mark the two points which mark the size of your claim. The first one with a left click and the second one with a right click. The order is important. Leftclicking will reset the selection. Once you have defined the second corner, the claim will be created automatically.
+
+## Resizing the claim
+To expand or shrink your claim you must right-click inside your claim with the `dPrevention tool` in your hand. You will automatically be set to the expand-mode. You have to left-click a corner of your claim, which are highlighted as glowstones. Once you have done this, you only need to right-click on the second point. The claim will automatically shrink or expand depending which block you rightclicked.
+
+## Adding and Removing players to/from the claim
+To allow other people for example to build on your claim, you have to whitelist them onto your claim. Todo that you have to open the Flag-menu of your claim via `/flags` while you standing inside your claim or access the menu via the `/dprevention info` menu. 
+
+You would have to whitelist them on `block-break`, `block-place` and `use` if you want to allow him to open doors and such.
+
+You can add a player whitelist a player by Shift + Rightclick on the specific flag and writing the players name in the chat when asked for. The flag should be set to Denied, otherwise any player can bypass the flag.
+
+If a player is provided which is already whitelisted it will remove him from the whitelist.
+ 
