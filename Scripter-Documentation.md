@@ -60,5 +60,18 @@ Has Player: Always. - this adds switches 'flagged:\<flag name\>' + 'permission:\
 Contexts: 
 |Context|Description|
 |-------|-----------|
-|<context.is_userclaim> |returns true if the claim is a userclaim.|
-|<context.area>| returns the AreaTag of the dPrevention area.|
+|<context.is_userclaim>|returns true if the claim is a userclaim.|
+|<context.area>|returns the AreaTag of the dPrevention area.|
+
+## custom event id:dPrevention_player_block_amount_changed
+
+Triggers: when the block level of a player changes
+
+Has Player: Always. - this adds switches 'flagged:\<flag name\>' + 'permission:\<node\>', in addition to the '\<player\>' link.
+
+Contexts: 
+|Context|Description|
+|-------|-----------|
+|<context.type>|returns flag type which was changed. Possible types are: `in_use`, `per_time`, `per_block`.|
+|<context.amount>|returns blocks that were added or given.|
+|<context.new_blocks>|returns the amount of free blocks the player has.|
