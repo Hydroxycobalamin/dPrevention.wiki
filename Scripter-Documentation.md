@@ -2,7 +2,7 @@
 The 'blocks' currency can be obtained from any item which is flagged with `dPrevention.blocks:<ElementTag(Number)`. It will be taken when the player right clicks with this item in his hand.
 
 # Flags
-All flags dPrevention uses are under the dPrevention flag.
+All flags dPrevention uses are under the `dPrevention` main key.
 
 ## Player Flags
 The following player flags are provided by dPrevention
@@ -36,11 +36,6 @@ The following world flags are provided by dPrevention
 |dPrevention.areas.admin.cuboids|\<ListTag(ElementTag)\>|Returns all admin cuboid note names of the world.|
 |dPrevention.areas.admin.ellipsoids|\<ListTag(ElementTag)\>|Returns all admin ellipsoid note names of the world.|
 |dPrevention.areas.admin.polygons|\<ListTag(ElementTag)\>|Returns all admin polygon note names of the world.|
-
-## Queue Flags
-|Flag|Object|Description|
-|---|---|---|
-|allow|\<bool\>|When an event is allowed to happen, the relevant queue will be flagged to stop the cancellation.|
 
 # Procedures
 |Name|Input|Output|Description|
