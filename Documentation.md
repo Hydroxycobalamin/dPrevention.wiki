@@ -45,14 +45,14 @@
 |block-ignites|Prevents blocks from igniting.|Block|
 |tnt|Prevents blocks from exploding. Prevents also explosions from entities.|Block/Entity|
 |vehicle-break|Prevents the breaking of vehicles|Vehicle|
-|vehicle-place|Prevents the placing of vehicles|Vehicle|
+|vehicle-place|Prevents Dispensers and Players from placing vehicles.|Player/Block|
 |block-change|Prevents entities from changing blocks|Entity|
 |entity-damage|Prevents damage by entities|Entity|
 |piston|Prevents pistons from modifying claims|Block|
 |lava-spread|Prevents lava from spreading.|Block|
 |water-spread|Prevents water from spreading.|Block|
-|spawn-monster|Prevents monsters from spawning.|Entity|
-|spawn-living|Prevents living-entities from spawning.|Entity|
+|~spawn-monster~|~Prevents monsters from spawning.~ Deprecated: Use entities flag with `monster` matcher. |~Entity~|
+|~spawn-living~|~Prevents living-entities from spawning.~ Deprecated: Use entities flag with `monster` matcher. |~Entity~|
 |entities|Prevents specific entities from spawning.|Entity|
 
 # Create and expand claims.
