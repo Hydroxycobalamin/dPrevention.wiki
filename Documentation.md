@@ -52,7 +52,7 @@
 |lava-spread|Prevents lava from spreading.|Block|
 |water-spread|Prevents water from spreading.|Block|
 |~spawn-monster~|~Prevents monsters from spawning.~ Deprecated: Use entities flag with `monster` matcher. |~Entity~|
-|~spawn-living~|~Prevents living-entities from spawning.~ Deprecated: Use entities flag with `monster` matcher. |~Entity~|
+|~spawn-living~|~Prevents living-entities from spawning.~ Deprecated: Use entities flag with `living` matcher. |~Entity~|
 |entities|Prevents specific entities from spawning.|Entity|
 
 # Create and expand claims.
