@@ -73,5 +73,5 @@ Contexts:
 |Context|Description|
 |-------|-----------|
 |<context.type>|returns flag type which was changed. Possible types are: `in_use`, `per_time`, `per_block`.|
-|<context.amount>|returns blocks that were added or given.|
+|<context.amount>|returns blocks that were taken or given.|
 |<context.new_blocks>|returns the amount of free blocks the player has.|
